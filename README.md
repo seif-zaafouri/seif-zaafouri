@@ -50,6 +50,8 @@ Compared classical and neural approaches for temporal-pattern recognition, inclu
 
 Studied **online learning algorithms for dynamic resource allocation in financial markets**, including FTL, FTRL and VB-FTRL-qN, and designed a meta-algorithm to improve predictive performance.
 
+[→ View project](https://github.com/seif-zaafouri/Online-Learning-for-Qantitative-Performance)
+
 `Online Learning` `FTRL` `Optimization` `Quantitative Finance`
 
 ### 🛰️ Change Detection from Satellite Imagery
