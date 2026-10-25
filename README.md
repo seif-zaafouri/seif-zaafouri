@@ -2,7 +2,7 @@
 
 I'm Seif, an engineering student at **CentraleSupélec / Université Paris-Saclay**.
 
-🔎 Looking for an **end-of-studies AI / ML Research internship starting in April or May 2027**.
+🔎 Looking for an **end-of-studies Data Science / AI / Quantitative Research internship starting in April or May 2027**.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
