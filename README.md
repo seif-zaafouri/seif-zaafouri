@@ -11,23 +11,23 @@ I'm a final-year engineering student at **CentraleSupélec, Université Paris-Sa
 ![Transformers](https://img.shields.io/badge/🤗%20Transformers-FFD21E)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white)
 
-## 🧠 Experience & Research
+## Experience & Research
 
-### ⚛️ Foundation Models for Atomistic Learning — CentraleSupélec
+### Foundation Models for Atomistic Learning — CVN & Entalpic
 
 Investigating how **geometric foundation models** can adapt to new atomistic energy prediction tasks from a small number of labeled structures.
 
 Our team is exploring how to combine **few-shot task inference** with geometric inductive biases, including rotation-invariant energy predictions. We aim to compare adaptation from examples with task-specific fine-tuning on DFT energy data.
 
-`Geometric Deep Learning` `Foundation Models` `Few-Shot Learning` `Equivariance` `Atomistic Modeling`
+`Geometric Deep Learning` `Foundation Models` `Equivariance` `Atomistic Modeling` `In-Context Learning` `Tabular Models` 
 
-### 🛰️ AI Research Scientist Intern — [CEA Paris-Saclay](https://www.cea.fr/paris-saclay/)  
+### AI Research Scientist Intern — CEA Paris-Saclay
 Research on **uncertainty quantification for large-scale radio-interferometric imaging**. Worked on deep-learning reconstruction and statistically reliable uncertainty estimates using equivariant bootstrap, conformal prediction and RCPS methods.  
 `Deep Learning` `Conformal Prediction` `RCPS` `Equivariant Bootstrap` `HPC`
 
-### 🚗 AI Research Scientist Intern — Stellantis R&D  
+### AI Research Scientist Intern — Stellantis R&D  
 Research on **model reduction and surrogate modelling for computationally expensive physical simulations**. Developed surrogate models and optimisation methods based on POD, Gaussian Processes, MLPs, Transolvers, Physics-Attention and Bayesian Optimization.  
-`POD` `Gaussian Processes` `MLP` `Physics-Attention` `Transolvers` `Bayesian Optimization`
+`POD` `Gaussian Processes` `MLP` `Physics-Attention` `Transolvers` `Bayesian Optimization` 
 
 ## 🎓 Academic Projects
 
@@ -84,14 +84,6 @@ The AI roadmap focuses on three components:
 - **Reality Fork + Reality Critic**, generating multiple counterfactual futures and scoring their football plausibility against real trajectories and deterministic baselines.
 
 `Imitation Learning` `Graph Neural Networks` `Transformers` `Trajectory Prediction` `Counterfactual Generation`
-
-### 🎙️ SNS — Singing Neural Studio
-
-Developing a local research prototype for **reference-guided vocal production transfer** while preserving the singer's identity.
-
-The pipeline combines source separation, melody-aware alignment and pitch correction, reference-conditioned audio processing, multi-track mixing and a roadmap toward differentiable DSP / learned audio effects.
-
-`Audio ML` `Demucs` `CREPE` `DTW` `Differentiable DSP` `PyTorch`
 
 
 ## 📬 Contact
