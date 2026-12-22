@@ -25,7 +25,7 @@ Our team is exploring how to combine **few-shot task inference** with geometric 
 Research on **uncertainty quantification for large-scale radio-interferometric imaging**. Worked on deep-learning reconstruction and statistically reliable uncertainty estimates using equivariant bootstrap, conformal prediction and RCPS methods.  
 `Deep Learning` `Conformal Prediction` `RCPS` `Equivariant Bootstrap` `HPC`
 
-### AI Research Scientist Intern — Stellantis R&D  
+### Applied AI Intern — Stellantis  
 Research on **model reduction and surrogate modelling for computationally expensive physical simulations**. Developed surrogate models and optimisation methods based on POD, Gaussian Processes, MLPs, Transolvers, Physics-Attention and Bayesian Optimization.  
 `POD` `Gaussian Processes` `MLP` `Physics-Attention` `Transolvers` `Bayesian Optimization` 
 
