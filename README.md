@@ -29,9 +29,9 @@ Research on **uncertainty quantification for large-scale radio-interferometric i
 Research on **model reduction and surrogate modelling for computationally expensive physical simulations**. Developed surrogate models and optimisation methods based on POD, Gaussian Processes, MLPs, Transolvers, Physics-Attention and Bayesian Optimization.  
 `POD` `Gaussian Processes` `MLP` `Physics-Attention` `Transolvers` `Bayesian Optimization` 
 
-## 🎓 Academic Projects
+## Academic Projects
 
-### 🧠 LLM Interpretability — Internal Perturbation Detection
+### LLM Interpretability — Internal Perturbation Detection
 
 Studying whether **LLMs can detect perturbations applied to their own internal representations**.
 
@@ -41,7 +41,7 @@ Injected concept vectors, random directions and Gaussian noise across Transforme
 
 `LLM Interpretability` `Activation Steering` `Transformers` `Psychophysics`
 
-### ⚛️ Quantum Machine Learning & Tensor-Network Simulation
+### Quantum Machine Learning & Tensor-Network Simulation
 
 Benchmarked tensor-network quantum simulation against standard state-vector approaches and developed a quantum clustering pipeline based on **quantum-state fidelity kernels**.
 
@@ -49,7 +49,7 @@ Benchmarked tensor-network quantum simulation against standard state-vector appr
 
 `Quantum Machine Learning` `JAX` `PennyLane` `Tensor Networks` `Qiskit`
 
-### 📈 Time-Series Clustering & Deep Learning
+### Time-Series Clustering & Deep Learning
 
 Compared classical and neural approaches for temporal-pattern recognition, including **K-Means, UK-Means and LSTM architectures**.
 
@@ -57,7 +57,7 @@ Compared classical and neural approaches for temporal-pattern recognition, inclu
 
 `Time Series` `Clustering` `LSTM` `Deep Learning`
 
-### 💹 Online Learning for Quantitative Finance
+### Online Learning for Quantitative Finance
 
 Studied **online learning algorithms for dynamic resource allocation in financial markets**, including FTL, FTRL and VB-FTRL-qN, and designed a meta-algorithm to improve predictive performance.
 
@@ -65,15 +65,15 @@ Studied **online learning algorithms for dynamic resource allocation in financia
 
 `Online Learning` `FTRL` `Optimization` `Quantitative Finance`
 
-### 🛰️ Change Detection from Satellite Imagery
+### Change Detection from Satellite Imagery
 
 Built a machine-learning pipeline for **multi-class geographical change detection from satellite imagery**, including denoising, normalization, spatial feature extraction and model comparison.
 
 `XGBoost` `Random Forest` `k-NN` `Neural Networks` `Remote Sensing`
 
-## 🛠️ Personal Projects
+## Personal Projects
 
-### ⚽ Reality Fork — AI Football Simulation
+### Reality Fork — AI Football Simulation
 
 Building an experimental football engine for **counterfactual simulation: what would plausibly happen next if a player made a different decision in a real match state?**
 
@@ -86,6 +86,6 @@ The AI roadmap focuses on three components:
 `Imitation Learning` `Graph Neural Networks` `Transformers` `Trajectory Prediction` `Counterfactual Generation`
 
 
-## 📬 Contact
+## Contact
 
 [LinkedIn](https://linkedin.com/in/seifzaafouri) • [Email](mailto:seif.zaafouri@student-cs.fr)
