@@ -11,35 +11,89 @@ I'm a final-year engineering student at **CentraleSupélec, Université Paris-Sa
 ![Transformers](https://img.shields.io/badge/🤗%20Transformers-FFD21E)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white)
 
-## Research & industry experience
+## 🧠 Experience & Research
 
-### Foundation Models for Atomistic Learning · CentraleSupélec
+### ⚛️ Foundation Models for Atomistic Learning — CentraleSupélec
 
-**Can a model learn a new energy prediction task from just a few examples?** In this ongoing team project, we're exploring how to combine geometric deep learning with few-shot learning for atomic structures. A key constraint is that rotating a structure should leave its predicted energy unchanged. We're investigating how encoding this symmetry affects the number of labeled examples a model needs to adapt.
+Investigating how **geometric foundation models** can adapt to new atomistic energy prediction tasks from a small number of labeled structures.
 
-### Radio astronomy · [CEA Paris-Saclay](https://www.cea.fr/paris-saclay/)
+Our team is exploring how to combine **few-shot task inference** with geometric inductive biases, including rotation-invariant energy predictions. We aim to compare adaptation from examples with task-specific fine-tuning on DFT energy data.
 
-As an **AI Research Scientist Intern**, I studied how much confidence astronomers can place in images reconstructed from incomplete radio telescope measurements. I combined deep learning with equivariant bootstrap methods and evaluated uncertainty estimates using conformal prediction and risk-controlling prediction sets (RCPS).
+`Geometric Deep Learning` `Foundation Models` `Few-Shot Learning` `Equivariance` `Atomistic Modeling`
 
-### Crash simulation · Stellantis R&D
+### 🛰️ AI Research Scientist Intern — [CEA Paris-Saclay](https://www.cea.fr/paris-saclay/)  
+Research on **uncertainty quantification for large-scale radio-interferometric imaging**. Worked on deep-learning reconstruction and statistically reliable uncertainty estimates using equivariant bootstrap, conformal prediction and RCPS methods.  
+`Deep Learning` `Conformal Prediction` `RCPS` `Equivariant Bootstrap` `HPC`
 
-As an **AI Research Scientist Intern**, I trained surrogate models to predict force–displacement curves from crash-box simulation meshes. I used physics-aware attention to capture interactions between mesh nodes and integrated the prediction workflow into an internal engineering tool.
+### 🚗 AI Research Scientist Intern — Stellantis R&D  
+Research on **model reduction and surrogate modelling for computationally expensive physical simulations**. Developed surrogate models and optimisation methods based on POD, Gaussian Processes, MLPs, Transolvers, Physics-Attention and Bayesian Optimization.  
+`POD` `Gaussian Processes` `MLP` `Physics-Attention` `Transolvers` `Bayesian Optimization`
 
-## Selected projects
+## 🎓 Academic Projects
 
-### [LLM interpretability](https://github.com/Elbysh/llm-introspection)
+### 🧠 LLM Interpretability — Internal Perturbation Detection
 
-Can a language model detect a change to its own internal representations? I injected concept vectors, random directions and Gaussian noise at different layers, then measured detection thresholds using forced-choice tasks and signal detection theory.
+Studying whether **LLMs can detect perturbations applied to their own internal representations**.
 
-| Project | What I worked on |
-| --- | --- |
-| [Quantum machine learning](https://github.com/seif-zaafouri/QML-Perfect-Simulation) | Benchmarked tensor networks against state-vector simulation and built a clustering pipeline using quantum fidelity kernels. |
-| [Time-series clustering](https://github.com/seif-zaafouri/-Comparative-Analysis-of-Time-Series-Clustering-Methods) | Compared K-Means, UK-Means and LSTMs for temporal pattern recognition. |
-| [Online learning for quantitative finance](https://github.com/seif-zaafouri/Online-Learning-for-Qantitative-Performance) | Studied dynamic resource allocation with FTL and FTRL variants and designed a meta-algorithm. |
-| Satellite imagery | Built a pipeline to detect and classify geographic changes using spatial features and supervised learning. |
+Injected concept vectors, random directions and Gaussian noise across Transformer layers, and designed a psychophysics-inspired evaluation framework using logit-based forced-choice tasks, psychometric thresholds, AUROC and signal-detection metrics.
 
-## Personal projects
+[→ View project](https://github.com/Elbysh/llm-introspection)
 
-**Reality Fork** · What if a football player had made a different decision? I'm building a simulation engine to explore alternative plays and compare their trajectories with real matches.
+`LLM Interpretability` `Activation Steering` `Transformers` `Psychophysics`
 
-**Singing Neural Studio** · I'm developing a prototype that transfers vocal production effects from a reference recording while preserving the singer's identity. It combines source separation, melody alignment, pitch correction and mixing.
+### ⚛️ Quantum Machine Learning & Tensor-Network Simulation
+
+Benchmarked tensor-network quantum simulation against standard state-vector approaches and developed a quantum clustering pipeline based on **quantum-state fidelity kernels**.
+
+[→ View project](https://github.com/seif-zaafouri/QML-Perfect-Simulation)
+
+`Quantum Machine Learning` `JAX` `PennyLane` `Tensor Networks` `Qiskit`
+
+### 📈 Time-Series Clustering & Deep Learning
+
+Compared classical and neural approaches for temporal-pattern recognition, including **K-Means, UK-Means and LSTM architectures**.
+
+[→ View project](https://github.com/seif-zaafouri/-Comparative-Analysis-of-Time-Series-Clustering-Methods)
+
+`Time Series` `Clustering` `LSTM` `Deep Learning`
+
+### 💹 Online Learning for Quantitative Finance
+
+Studied **online learning algorithms for dynamic resource allocation in financial markets**, including FTL, FTRL and VB-FTRL-qN, and designed a meta-algorithm to improve predictive performance.
+
+[→ View project](https://github.com/seif-zaafouri/Online-Learning-for-Qantitative-Performance)
+
+`Online Learning` `FTRL` `Optimization` `Quantitative Finance`
+
+### 🛰️ Change Detection from Satellite Imagery
+
+Built a machine-learning pipeline for **multi-class geographical change detection from satellite imagery**, including denoising, normalization, spatial feature extraction and model comparison.
+
+`XGBoost` `Random Forest` `k-NN` `Neural Networks` `Remote Sensing`
+
+## 🛠️ Personal Projects
+
+### ⚽ Reality Fork — AI Football Simulation
+
+Building an experimental football engine for **counterfactual simulation: what would plausibly happen next if a player made a different decision in a real match state?**
+
+The AI roadmap focuses on three components:
+
+- a **learned football controller** trained through imitation learning to map player intent and match state to physically coherent actions;
+- a **spatio-temporal multi-agent model** combining player-interaction graphs with temporal modelling to predict player and ball trajectories;
+- **Reality Fork + Reality Critic**, generating multiple counterfactual futures and scoring their football plausibility against real trajectories and deterministic baselines.
+
+`Imitation Learning` `Graph Neural Networks` `Transformers` `Trajectory Prediction` `Counterfactual Generation`
+
+### 🎙️ SNS — Singing Neural Studio
+
+Developing a local research prototype for **reference-guided vocal production transfer** while preserving the singer's identity.
+
+The pipeline combines source separation, melody-aware alignment and pitch correction, reference-conditioned audio processing, multi-track mixing and a roadmap toward differentiable DSP / learned audio effects.
+
+`Audio ML` `Demucs` `CREPE` `DTW` `Differentiable DSP` `PyTorch`
+
+
+## 📬 Contact
+
+[LinkedIn](https://linkedin.com/in/seifzaafouri) • [Email](mailto:seif.zaafouri@student-cs.fr)
