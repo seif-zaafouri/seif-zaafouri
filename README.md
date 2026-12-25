@@ -77,13 +77,6 @@ Built a machine-learning pipeline for **multi-class geographical change detectio
 
 Building an experimental football engine for **counterfactual simulation: what would plausibly happen next if a player made a different decision in a real match state?**
 
-The AI roadmap focuses on three components:
-
-- a **learned football controller** trained through imitation learning to map player intent and match state to physically coherent actions;
-- a **spatio-temporal multi-agent model** combining player-interaction graphs with temporal modelling to predict player and ball trajectories;
-- **Reality Fork + Reality Critic**, generating multiple counterfactual futures and scoring their football plausibility against real trajectories and deterministic baselines.
-
-`Imitation Learning` `Graph Neural Networks` `Transformers` `Trajectory Prediction` `Counterfactual Generation`
 
 
 ## Contact
